@@ -6,7 +6,7 @@
   "scope": "Escolas da rede MUNICIPAL presentes no catálogo geográfico SEDUC/RS 2023",
   "source": "https://www.fnde.gov.br/pddeinfo/pddeinfo/escola/consultar",
   "sourceType": "PDDE Info · consulta pública por código INEP e exercício",
-  "updatedAt": "2026-10-17T18:45:47.649428+00:00",
+  "updatedAt": "2026-12-14T01:58:01.034271+00:00",
   "schoolsChecked": 89,
   "schoolsResponded": 89,
   "schoolsWithPublishedPayments": 82,
@@ -192,6 +192,11 @@
       "paymentCount": 8,
       "payments": [
         {
+          "program": "PDDE Basico - 2 Parcela",
+          "paidBRL": 9195.0,
+          "paymentDate": "2025-09-25"
+        },
+        {
           "program": "PDDE Emergencial RS- Adicional - P1",
           "paidBRL": 38000.0,
           "paymentDate": "2025-02-14"
@@ -202,24 +207,14 @@
           "paymentDate": "2025-05-16"
         },
         {
-          "program": "PDDE Basico - 2 Parcela",
-          "paidBRL": 9195.0,
-          "paymentDate": "2025-09-25"
-        },
-        {
           "program": "PDDE Diversidades-R. Étnico-Raciais 2025 - P1",
           "paidBRL": 3700.0,
           "paymentDate": "2025-10-22"
         },
         {
-          "program": "Escola e Comunidade 2025 - P1",
-          "paidBRL": 3000.0,
-          "paymentDate": "2025-12-08"
-        },
-        {
-          "program": "Educação Conectada 2025 - P1",
+          "program": "Educação Conectada 2024 - P1",
           "paidBRL": 3892.0,
-          "paymentDate": "2025-12-16"
+          "paymentDate": "2025-03-26"
         },
         {
           "program": "Escola e Comunidade 2024 - P1",
@@ -227,9 +222,14 @@
           "paymentDate": "2025-03-21"
         },
         {
-          "program": "Educação Conectada 2024 - P1",
+          "program": "Educação Conectada 2025 - P1",
           "paidBRL": 3892.0,
-          "paymentDate": "2025-03-26"
+          "paymentDate": "2025-12-16"
+        },
+        {
+          "program": "Escola e Comunidade 2025 - P1",
+          "paidBRL": 3000.0,
+          "paymentDate": "2025-12-08"
         }
       ]
     },
@@ -328,9 +328,9 @@
       "paymentCount": 6,
       "payments": [
         {
-          "program": "PDDE Emergencial RS- Adicional - P1",
-          "paidBRL": 38000.0,
-          "paymentDate": "2025-01-24"
+          "program": "PDDE Basico - 2 Parcela",
+          "paidBRL": 5485.0,
+          "paymentDate": "2025-09-25"
         },
         {
           "program": "PDDE Basico - 1 Parcela",
@@ -338,9 +338,9 @@
           "paymentDate": "2025-07-11"
         },
         {
-          "program": "PDDE Basico - 2 Parcela",
-          "paidBRL": 5485.0,
-          "paymentDate": "2025-09-25"
+          "program": "PDDE Emergencial RS- Adicional - P1",
+          "paidBRL": 38000.0,
+          "paymentDate": "2025-01-24"
         },
         {
           "program": "PDDE Diversidades-R. Étnico-Raciais 2025 - P1",
@@ -348,14 +348,14 @@
           "paymentDate": "2025-10-22"
         },
         {
-          "program": "Educação Conectada 2025 - P1",
-          "paidBRL": 3328.0,
-          "paymentDate": "2025-10-23"
-        },
-        {
           "program": "Escola e Comunidade 2025 - P1",
           "paidBRL": 2500.0,
           "paymentDate": "2025-12-08"
+        },
+        {
+          "program": "Educação Conectada 2025 - P1",
+          "paidBRL": 3328.0,
+          "paymentDate": "2025-10-23"
         }
       ]
     },
@@ -387,14 +387,14 @@
           "paymentDate": "2025-10-24"
         },
         {
-          "program": "Educação Conectada 2025 - P1",
-          "paidBRL": 3328.0,
-          "paymentDate": "2025-11-26"
-        },
-        {
           "program": "Escola e Comunidade 2025 - P1",
           "paidBRL": 2500.0,
           "paymentDate": "2025-12-08"
+        },
+        {
+          "program": "Educação Conectada 2025 - P1",
+          "paidBRL": 3328.0,
+          "paymentDate": "2025-11-26"
         }
       ]
     },
@@ -406,6 +406,11 @@
       "paymentCount": 5,
       "payments": [
         {
+          "program": "PDDE Basico - 2 Parcela",
+          "paidBRL": 6185.0,
+          "paymentDate": "2025-11-06"
+        },
+        {
           "program": "PDDE Basico - 1 Parcela",
           "paidBRL": 6185.0,
           "paymentDate": "2025-05-16"
@@ -414,11 +419,6 @@
           "program": "PDDE Emergencial RS- Adicional - P1",
           "paidBRL": 38000.0,
           "paymentDate": "2025-01-24"
-        },
-        {
-          "program": "PDDE Basico - 2 Parcela",
-          "paidBRL": 6185.0,
-          "paymentDate": "2025-11-06"
         },
         {
           "program": "PDDE Diversidades-R. Étnico-Raciais 2025 - P1",
@@ -479,6 +479,11 @@
       "paymentCount": 5,
       "payments": [
         {
+          "program": "PDDE Basico - 2 Parcela",
+          "paidBRL": 5965.0,
+          "paymentDate": "2025-09-25"
+        },
+        {
           "program": "PDDE Basico - 1 Parcela",
           "paidBRL": 5965.0,
           "paymentDate": "2025-05-16"
@@ -487,11 +492,6 @@
           "program": "PDDE Emergencial RS- Adicional - P1",
           "paidBRL": 38000.0,
           "paymentDate": "2025-01-24"
-        },
-        {
-          "program": "PDDE Basico - 2 Parcela",
-          "paidBRL": 5965.0,
-          "paymentDate": "2025-09-25"
         },
         {
           "program": "PDDE Diversidades-R. Étnico-Raciais 2025 - P1",
@@ -513,6 +513,11 @@
       "paymentCount": 6,
       "payments": [
         {
+          "program": "PDDE Basico - 2 Parcela",
+          "paidBRL": 6165.0,
+          "paymentDate": "2025-09-25"
+        },
+        {
           "program": "PDDE Emergencial RS- Adicional - P1",
           "paidBRL": 38000.0,
           "paymentDate": "2025-05-23"
@@ -523,24 +528,19 @@
           "paymentDate": "2025-05-16"
         },
         {
-          "program": "PDDE Basico - 2 Parcela",
-          "paidBRL": 6165.0,
-          "paymentDate": "2025-09-25"
-        },
-        {
           "program": "PDDE Diversidades-R. Étnico-Raciais 2025 - P1",
           "paidBRL": 3700.0,
           "paymentDate": "2025-10-22"
         },
         {
-          "program": "Educação Conectada 2025 - P1",
-          "paidBRL": 3892.0,
-          "paymentDate": "2025-12-16"
-        },
-        {
           "program": "Escola e Comunidade 2025 - P1",
           "paidBRL": 3000.0,
           "paymentDate": "2025-12-08"
+        },
+        {
+          "program": "Educação Conectada 2025 - P1",
+          "paidBRL": 3892.0,
+          "paymentDate": "2025-12-16"
         }
       ]
     },
@@ -557,14 +557,14 @@
           "paymentDate": "2025-09-25"
         },
         {
-          "program": "PDDE Basico - 1 Parcela",
-          "paidBRL": 3155.0,
-          "paymentDate": "2025-05-16"
-        },
-        {
           "program": "PDDE Emergencial RS- Adicional - P1",
           "paidBRL": 30400.0,
           "paymentDate": "2025-01-24"
+        },
+        {
+          "program": "PDDE Basico - 1 Parcela",
+          "paidBRL": 3155.0,
+          "paymentDate": "2025-05-16"
         },
         {
           "program": "PDDE Diversidades-R. Étnico-Raciais 2025 - P1",
@@ -572,14 +572,14 @@
           "paymentDate": "2025-10-22"
         },
         {
-          "program": "Educação Conectada 2025 - P1",
-          "paidBRL": 2451.0,
-          "paymentDate": "2025-10-23"
-        },
-        {
           "program": "Escola e Comunidade 2025 - P1",
           "paidBRL": 2500.0,
           "paymentDate": "2025-12-08"
+        },
+        {
+          "program": "Educação Conectada 2025 - P1",
+          "paidBRL": 2451.0,
+          "paymentDate": "2025-10-23"
         }
       ]
     },
@@ -625,9 +625,9 @@
       "paymentCount": 6,
       "payments": [
         {
-          "program": "PDDE Emergencial RS- Adicional - P1",
-          "paidBRL": 38000.0,
-          "paymentDate": "2025-01-24"
+          "program": "PDDE Basico - 2 Parcela",
+          "paidBRL": 5245.0,
+          "paymentDate": "2025-10-10"
         },
         {
           "program": "PDDE Basico - 1 Parcela",
@@ -635,9 +635,9 @@
           "paymentDate": "2025-05-16"
         },
         {
-          "program": "PDDE Basico - 2 Parcela",
-          "paidBRL": 5245.0,
-          "paymentDate": "2025-10-10"
+          "program": "PDDE Emergencial RS- Adicional - P1",
+          "paidBRL": 38000.0,
+          "paymentDate": "2025-01-24"
         },
         {
           "program": "PDDE Diversidades-R. Étnico-Raciais 2025 - P1",
@@ -645,14 +645,14 @@
           "paymentDate": "2025-10-22"
         },
         {
-          "program": "Educação Conectada 2025 - P1",
-          "paidBRL": 3328.0,
-          "paymentDate": "2025-11-26"
-        },
-        {
           "program": "Escola e Comunidade 2025 - P1",
           "paidBRL": 2500.0,
           "paymentDate": "2025-12-08"
+        },
+        {
+          "program": "Educação Conectada 2025 - P1",
+          "paidBRL": 3328.0,
+          "paymentDate": "2025-11-26"
         }
       ]
     },
@@ -669,14 +669,14 @@
           "paymentDate": "2025-09-25"
         },
         {
-          "program": "PDDE Basico - 1 Parcela",
-          "paidBRL": 7095.0,
-          "paymentDate": "2025-05-16"
-        },
-        {
           "program": "PDDE Emergencial RS- Adicional - P1",
           "paidBRL": 38000.0,
           "paymentDate": "2025-01-24"
+        },
+        {
+          "program": "PDDE Basico - 1 Parcela",
+          "paidBRL": 7095.0,
+          "paymentDate": "2025-05-16"
         },
         {
           "program": "PDDE Diversidades-R. Étnico-Raciais 2025 - P1",
@@ -684,14 +684,14 @@
           "paymentDate": "2025-10-22"
         },
         {
-          "program": "Educação Conectada 2025 - P1",
-          "paidBRL": 3892.0,
-          "paymentDate": "2025-10-23"
-        },
-        {
           "program": "Escola e Comunidade 2025 - P1",
           "paidBRL": 3000.0,
           "paymentDate": "2025-12-08"
+        },
+        {
+          "program": "Educação Conectada 2025 - P1",
+          "paidBRL": 3892.0,
+          "paymentDate": "2025-10-23"
         }
       ]
     },
@@ -703,9 +703,9 @@
       "paymentCount": 6,
       "payments": [
         {
-          "program": "PDDE Emergencial RS- Adicional - P1",
-          "paidBRL": 38000.0,
-          "paymentDate": "2025-01-24"
+          "program": "PDDE Basico - 2 Parcela",
+          "paidBRL": 5275.0,
+          "paymentDate": "2025-09-25"
         },
         {
           "program": "PDDE Basico - 1 Parcela",
@@ -713,9 +713,9 @@
           "paymentDate": "2025-05-16"
         },
         {
-          "program": "PDDE Basico - 2 Parcela",
-          "paidBRL": 5275.0,
-          "paymentDate": "2025-09-25"
+          "program": "PDDE Emergencial RS- Adicional - P1",
+          "paidBRL": 38000.0,
+          "paymentDate": "2025-01-24"
         },
         {
           "program": "PDDE Diversidades-R. Étnico-Raciais 2025 - P1",
@@ -723,14 +723,14 @@
           "paymentDate": "2025-10-22"
         },
         {
-          "program": "Educação Conectada 2025 - P1",
-          "paidBRL": 3328.0,
-          "paymentDate": "2025-11-26"
-        },
-        {
           "program": "Escola e Comunidade 2025 - P1",
           "paidBRL": 2500.0,
           "paymentDate": "2025-12-08"
+        },
+        {
+          "program": "Educação Conectada 2025 - P1",
+          "paidBRL": 3328.0,
+          "paymentDate": "2025-11-26"
         }
       ]
     },
@@ -776,9 +776,9 @@
       "paymentCount": 6,
       "payments": [
         {
-          "program": "PDDE Emergencial RS- Adicional - P1",
-          "paidBRL": 38000.0,
-          "paymentDate": "2025-01-24"
+          "program": "PDDE Basico - 2 Parcela",
+          "paidBRL": 6695.0,
+          "paymentDate": "2025-09-25"
         },
         {
           "program": "PDDE Basico - 1 Parcela",
@@ -786,9 +786,9 @@
           "paymentDate": "2025-05-16"
         },
         {
-          "program": "PDDE Basico - 2 Parcela",
-          "paidBRL": 6695.0,
-          "paymentDate": "2025-09-25"
+          "program": "PDDE Emergencial RS- Adicional - P1",
+          "paidBRL": 38000.0,
+          "paymentDate": "2025-01-24"
         },
         {
           "program": "PDDE Diversidades-R. Étnico-Raciais 2025 - P1",
@@ -796,14 +796,14 @@
           "paymentDate": "2025-10-22"
         },
         {
-          "program": "Educação Conectada 2025 - P1",
-          "paidBRL": 3892.0,
-          "paymentDate": "2025-11-26"
-        },
-        {
           "program": "Escola e Comunidade 2025 - P1",
           "paidBRL": 3000.0,
           "paymentDate": "2025-12-08"
+        },
+        {
+          "program": "Educação Conectada 2025 - P1",
+          "paidBRL": 3892.0,
+          "paymentDate": "2025-11-26"
         }
       ]
     },
@@ -820,14 +820,14 @@
           "paymentDate": "2025-09-25"
         },
         {
-          "program": "PDDE Emergencial RS- Adicional - P1",
-          "paidBRL": 38000.0,
-          "paymentDate": "2025-01-24"
-        },
-        {
           "program": "PDDE Basico - 1 Parcela",
           "paidBRL": 7845.0,
           "paymentDate": "2025-05-16"
+        },
+        {
+          "program": "PDDE Emergencial RS- Adicional - P1",
+          "paidBRL": 38000.0,
+          "paymentDate": "2025-01-24"
         },
         {
           "program": "PDDE Diversidades-R. Étnico-Raciais 2025 - P1",
@@ -835,14 +835,14 @@
           "paymentDate": "2025-10-22"
         },
         {
-          "program": "Educação Conectada 2025 - P1",
-          "paidBRL": 3892.0,
-          "paymentDate": "2025-10-23"
-        },
-        {
           "program": "Escola e Comunidade 2025 - P1",
           "paidBRL": 3000.0,
           "paymentDate": "2025-12-08"
+        },
+        {
+          "program": "Educação Conectada 2025 - P1",
+          "paidBRL": 3892.0,
+          "paymentDate": "2025-10-23"
         }
       ]
     },
@@ -1000,6 +1000,11 @@
       "paymentCount": 5,
       "payments": [
         {
+          "program": "PDDE Basico - 2 Parcela",
+          "paidBRL": 6905.0,
+          "paymentDate": "2025-09-25"
+        },
+        {
           "program": "PDDE Emergencial RS- Adicional - P1",
           "paidBRL": 38000.0,
           "paymentDate": "2025-01-24"
@@ -1008,11 +1013,6 @@
           "program": "PDDE Basico - 1 Parcela",
           "paidBRL": 6905.0,
           "paymentDate": "2025-05-16"
-        },
-        {
-          "program": "PDDE Basico - 2 Parcela",
-          "paidBRL": 6905.0,
-          "paymentDate": "2025-09-25"
         },
         {
           "program": "PDDE Diversidades-R. Étnico-Raciais 2025 - P1",
@@ -1321,14 +1321,14 @@
       "paymentCount": 5,
       "payments": [
         {
-          "program": "PDDE Basico - 1 Parcela",
-          "paidBRL": 3585.0,
-          "paymentDate": "2025-05-16"
-        },
-        {
           "program": "PDDE Basico - 2 Parcela",
           "paidBRL": 3585.0,
           "paymentDate": "2025-09-25"
+        },
+        {
+          "program": "PDDE Basico - 1 Parcela",
+          "paidBRL": 3585.0,
+          "paymentDate": "2025-05-16"
         },
         {
           "program": "PDDE Diversidades-R. Étnico-Raciais 2025 - P1",
@@ -1389,6 +1389,11 @@
       "paymentCount": 5,
       "payments": [
         {
+          "program": "PDDE Basico - 2 Parcela",
+          "paidBRL": 10555.0,
+          "paymentDate": "2025-09-25"
+        },
+        {
           "program": "PDDE Emergencial RS- Adicional - P1",
           "paidBRL": 38000.0,
           "paymentDate": "2025-01-24"
@@ -1397,11 +1402,6 @@
           "program": "PDDE Basico - 1 Parcela",
           "paidBRL": 10555.0,
           "paymentDate": "2025-05-16"
-        },
-        {
-          "program": "PDDE Basico - 2 Parcela",
-          "paidBRL": 10555.0,
-          "paymentDate": "2025-09-25"
         },
         {
           "program": "PDDE Diversidades-R. Étnico-Raciais 2025 - P1",
@@ -1559,11 +1559,6 @@
       "paymentCount": 6,
       "payments": [
         {
-          "program": "PDDE Basico - 2 Parcela",
-          "paidBRL": 6215.0,
-          "paymentDate": "2025-09-25"
-        },
-        {
           "program": "PDDE Emergencial RS- Adicional - P1",
           "paidBRL": 38000.0,
           "paymentDate": "2025-01-24"
@@ -1574,19 +1569,24 @@
           "paymentDate": "2025-07-11"
         },
         {
+          "program": "PDDE Basico - 2 Parcela",
+          "paidBRL": 6215.0,
+          "paymentDate": "2025-09-25"
+        },
+        {
           "program": "PDDE Diversidades-R. Étnico-Raciais 2025 - P1",
           "paidBRL": 3700.0,
           "paymentDate": "2025-10-22"
         },
         {
-          "program": "Escola e Comunidade 2025 - P1",
-          "paidBRL": 2500.0,
-          "paymentDate": "2025-12-08"
-        },
-        {
           "program": "Educação Conectada 2025 - P1",
           "paidBRL": 3328.0,
           "paymentDate": "2025-12-16"
+        },
+        {
+          "program": "Escola e Comunidade 2025 - P1",
+          "paidBRL": 2500.0,
+          "paymentDate": "2025-12-08"
         }
       ]
     },
@@ -1690,6 +1690,11 @@
       "paymentCount": 5,
       "payments": [
         {
+          "program": "PDDE Basico - Primeira Infancia - P1",
+          "paidBRL": 2735.0,
+          "paymentDate": "2025-05-15"
+        },
+        {
           "program": "PDDE Basico - Primeira Infancia - P2",
           "paidBRL": 2735.0,
           "paymentDate": "2025-09-26"
@@ -1700,19 +1705,14 @@
           "paymentDate": "2025-01-24"
         },
         {
-          "program": "PDDE Basico - Primeira Infancia - P1",
-          "paidBRL": 2735.0,
-          "paymentDate": "2025-05-15"
+          "program": "Educação Conectada 2024 - P1",
+          "paidBRL": 3328.0,
+          "paymentDate": "2025-03-26"
         },
         {
           "program": "Educação Conectada 2025 - P1",
           "paidBRL": 2451.0,
           "paymentDate": "2025-12-16"
-        },
-        {
-          "program": "Educação Conectada 2024 - P1",
-          "paidBRL": 3328.0,
-          "paymentDate": "2025-03-26"
         }
       ]
     },
@@ -1758,14 +1758,14 @@
           "paymentDate": "2025-12-15"
         },
         {
-          "program": "Educação Conectada 2025 - P1",
-          "paidBRL": 3892.0,
-          "paymentDate": "2025-12-16"
-        },
-        {
           "program": "Escola e Comunidade 2025 - P1",
           "paidBRL": 3000.0,
           "paymentDate": "2025-12-08"
+        },
+        {
+          "program": "Educação Conectada 2025 - P1",
+          "paidBRL": 3892.0,
+          "paymentDate": "2025-12-16"
         }
       ]
     },
@@ -1777,14 +1777,14 @@
       "paymentCount": 6,
       "payments": [
         {
-          "program": "PDDE Basico - 1 Parcela",
-          "paidBRL": 8695.0,
-          "paymentDate": "2025-05-16"
-        },
-        {
           "program": "PDDE Basico - 2 Parcela",
           "paidBRL": 8695.0,
           "paymentDate": "2025-09-25"
+        },
+        {
+          "program": "PDDE Basico - 1 Parcela",
+          "paidBRL": 8695.0,
+          "paymentDate": "2025-05-16"
         },
         {
           "program": "PDDE Emergencial RS- Adicional - P1",
@@ -1797,14 +1797,14 @@
           "paymentDate": "2025-10-22"
         },
         {
-          "program": "Escola e Comunidade 2025 - P1",
-          "paidBRL": 3000.0,
-          "paymentDate": "2025-12-08"
-        },
-        {
           "program": "Educação Conectada 2025 - P1",
           "paidBRL": 3892.0,
           "paymentDate": "2025-10-23"
+        },
+        {
+          "program": "Escola e Comunidade 2025 - P1",
+          "paidBRL": 3000.0,
+          "paymentDate": "2025-12-08"
         }
       ]
     },
@@ -1816,6 +1816,11 @@
       "paymentCount": 7,
       "payments": [
         {
+          "program": "PDDE Basico - 2 Parcela",
+          "paidBRL": 10605.0,
+          "paymentDate": "2025-09-25"
+        },
+        {
           "program": "PDDE Basico - 1 Parcela",
           "paidBRL": 10605.0,
           "paymentDate": "2025-05-16"
@@ -1826,19 +1831,14 @@
           "paymentDate": "2025-01-24"
         },
         {
-          "program": "PDDE Basico - 2 Parcela",
-          "paidBRL": 10605.0,
-          "paymentDate": "2025-09-25"
-        },
-        {
           "program": "PDDE Diversidades-R. Étnico-Raciais 2025 - P1",
           "paidBRL": 3700.0,
           "paymentDate": "2025-10-22"
         },
         {
-          "program": "Escola das Adolescências 2025 - P1",
-          "paidBRL": 7800.0,
-          "paymentDate": "2025-12-15"
+          "program": "Escola e Comunidade 2025 - P1",
+          "paidBRL": 3000.0,
+          "paymentDate": "2025-12-08"
         },
         {
           "program": "Educação Conectada 2025 - P1",
@@ -1846,9 +1846,9 @@
           "paymentDate": "2025-10-23"
         },
         {
-          "program": "Escola e Comunidade 2025 - P1",
-          "paidBRL": 3000.0,
-          "paymentDate": "2025-12-08"
+          "program": "Escola das Adolescências 2025 - P1",
+          "paidBRL": 7800.0,
+          "paymentDate": "2025-12-15"
         }
       ]
     },
@@ -1865,14 +1865,14 @@
           "paymentDate": "2025-05-15"
         },
         {
-          "program": "Emergencial RS - Prim.Infancia.Adicional - P1",
-          "paidBRL": 30400.0,
-          "paymentDate": "2025-01-24"
-        },
-        {
           "program": "PDDE Basico - Primeira Infancia - P2",
           "paidBRL": 2645.0,
           "paymentDate": "2025-09-26"
+        },
+        {
+          "program": "Emergencial RS - Prim.Infancia.Adicional - P1",
+          "paidBRL": 30400.0,
+          "paymentDate": "2025-01-24"
         },
         {
           "program": "Educação Conectada 2025 - P1",
@@ -2010,14 +2010,14 @@
           "paymentDate": "2025-09-26"
         },
         {
-          "program": "Educação Conectada 2025 - P1",
-          "paidBRL": 2451.0,
-          "paymentDate": "2025-12-16"
-        },
-        {
           "program": "Educação Conectada 2024 - P1",
           "paidBRL": 2451.0,
           "paymentDate": "2025-03-26"
+        },
+        {
+          "program": "Educação Conectada 2025 - P1",
+          "paidBRL": 2451.0,
+          "paymentDate": "2025-12-16"
         }
       ]
     },
@@ -2172,14 +2172,14 @@
           "paymentDate": "2025-05-15"
         },
         {
-          "program": "Emergencial RS - Prim.Infancia.Adicional - P1",
-          "paidBRL": 30400.0,
-          "paymentDate": "2025-01-24"
-        },
-        {
           "program": "PDDE Basico - Primeira Infancia - P2",
           "paidBRL": 2545.0,
           "paymentDate": "2025-09-26"
+        },
+        {
+          "program": "Emergencial RS - Prim.Infancia.Adicional - P1",
+          "paidBRL": 30400.0,
+          "paymentDate": "2025-01-24"
         },
         {
           "program": "Educação Conectada 2025 - P1",
@@ -2606,6 +2606,11 @@
       "paymentCount": 5,
       "payments": [
         {
+          "program": "PDDE Basico - Primeira Infancia - P1",
+          "paidBRL": 2645.0,
+          "paymentDate": "2025-05-15"
+        },
+        {
           "program": "PDDE Basico - Primeira Infancia - P2",
           "paidBRL": 2645.0,
           "paymentDate": "2025-09-26"
@@ -2616,19 +2621,14 @@
           "paymentDate": "2025-05-23"
         },
         {
-          "program": "PDDE Basico - Primeira Infancia - P1",
-          "paidBRL": 2645.0,
-          "paymentDate": "2025-05-15"
+          "program": "Educação Conectada 2024 - P1",
+          "paidBRL": 2451.0,
+          "paymentDate": "2025-03-26"
         },
         {
           "program": "Educação Conectada 2025 - P1",
           "paidBRL": 2451.0,
           "paymentDate": "2025-12-16"
-        },
-        {
-          "program": "Educação Conectada 2024 - P1",
-          "paidBRL": 2451.0,
-          "paymentDate": "2025-03-26"
         }
       ]
     },
@@ -2720,14 +2720,14 @@
           "paymentDate": "2025-07-11"
         },
         {
-          "program": "Educação Conectada 2025 - P1",
-          "paidBRL": 2451.0,
-          "paymentDate": "2025-11-26"
-        },
-        {
           "program": "Educação Conectada 2024 - P1",
           "paidBRL": 2451.0,
           "paymentDate": "2025-07-25"
+        },
+        {
+          "program": "Educação Conectada 2025 - P1",
+          "paidBRL": 2451.0,
+          "paymentDate": "2025-11-26"
         }
       ]
     }
